@@ -1,0 +1,270 @@
+[
+  {
+    "title": "FlowSeg: Dynamic Semantic Guidance for LLM-Conditioned Segmentation",
+    "authors": "Zekang Zhang, Guangyu Gao*, Youyun Tang, ChengJing Wu, Xiaochao Qu, Chi Harold Liu, Jianbo Jiao, Yunchao Wei, Luoqi Liu, Ting Liu",
+    "venue": "International Conference on Machine Learning (ICML). 2026: Accepted.",
+    "year": 2026,
+    "links": [
+      "https://zkzhang98.github.io/FlowSeg_page/"
+    ]
+  },
+  {
+    "title": "ReBac: Current-to-Past Residual Background Correction for Class-Incremental Semantic Segmentation",
+    "authors": "Guangyu Gao, Anqi Zhang, Jianbo Jiao, Fangkunhan Liu, Chi Harold Liu, and Yunchao Wei",
+    "venue": "International Journal of Computer Vision (IJCV). 2026: Accepted.",
+    "year": 2026,
+    "links": [
+      "https://github.com/ANDYZAQ/ReBac"
+    ]
+  },
+  {
+    "title": "SynerNet: Broad-to-precise CAM synergy for weakly supervised semantic segmentation",
+    "authors": "Zhonggai Wang, Guangyu Gao*, Zhuoshu Li, and A.K. Qin",
+    "venue": "Neural Networks. 2026: 202(C)",
+    "year": 2026,
+    "links": [
+      "https://github.com/ZhonggaiWang/SynerNet"
+    ]
+  },
+  {
+    "title": "Rethinking MLLM Itself as a Segmenter with a Single Segmentation Token",
+    "authors": "Anqi Zhang, Xiaokang Ji, Guangyu Gao*, Jianbo Jiao, Chi Harold Liu, and Yunchao Wei",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2026: Accepted.",
+    "year": 2026,
+    "links": [
+      "https://github.com/ANDYZAQ/SELF1E"
+    ]
+  },
+  {
+    "title": "CoMBO: Conflict Mitigation via Branched Optimization for Class Incremental Segmentation",
+    "authors": "Kai Fang, Anqi Zhang, Guangyu Gao*, Jianbo Jiao, Chi Harold Liu, and Yunchao Wei",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2025: 25667-25676.",
+    "year": 2025,
+    "links": [
+      "CoMBO.html",
+      "https://github.com/KaiXu47/CoMBO",
+      "CVPR2025_CISS.pdf"
+    ]
+  },
+  {
+    "title": "PRFormer: Matching Proposal and Reference Masks by Semantic and Spatial Similarity for Few-Shot Semantic Segmentation",
+    "authors": "Anqi Zhang, Guangyu Gao*, Jianbo Jiao, Chi Harold Liu, and Yunchao Wei",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2025.3",
+    "year": 2025,
+    "links": [
+      "https://github.com/ANDYZAQ/PRFormer"
+    ]
+  },
+  {
+    "title": "Advertising or Adversarial? AdvSign: Artistic Advertising Sign Camouflage for Target Physical Attacking to Object Detector",
+    "authors": "Guangyu Gao*, Zhuocheng Lv, Yan Zhang, and Alex Kai Qin",
+    "venue": "Neural Networks 186 (2025): 107271",
+    "year": 2025,
+    "links": []
+  },
+  {
+    "title": "MKSNet: Advanced Small Object Detection in Remote Sensing Imagery with Multi-Kernel and Dual Attention Mechanisms",
+    "authors": "Jiahao Zhang, Xiao Zhao, Guangyu Gao*",
+    "venue": "International Conference on Multimedia Modeling (MMM), 2025.",
+    "year": 2025,
+    "links": []
+  },
+  {
+    "title": "Bridge the Points: Graph-based Few-shot Segment Anything Semantically",
+    "authors": "Anqi Zhang, Guangyu Gao*, Jianbo Jiao, Chi Harold Liu, and Yunchao Wei",
+    "venue": "The Thirty-Eighth Annual Conference on Neural Information Processing Systems (NeurIPS 2024), Spotlight , 2024, 37:33232-33261.",
+    "year": 2024,
+    "links": [
+      "https://github.com/ANDYZAQ/GF-SAM"
+    ]
+  },
+  {
+    "title": "Background Adaptation with Residual Modeling for Exemplar-Free Class-Incremental Semantic Segmentation",
+    "authors": "Anqi Zhang, Guangyu Gao*",
+    "venue": "European Conference on Computer Vision (ECCV 2024).",
+    "year": 2024,
+    "links": [
+      "https://andyzaq.github.io/barmsite/"
+    ]
+  },
+  {
+    "title": "Car or Bus? CLearSeg: CLIP-enhanced Discrimination among Resembling Classes for Few-Shot Semantic Segmentation",
+    "authors": "Anqi Zhang, Guangyu Gao*, Zhuocheng Lv, Yukun An",
+    "venue": "International Conference on MultiMedia Modeling (MMM), 2024:172-186.",
+    "year": 2024,
+    "links": []
+  },
+  {
+    "title": "Source-Free Active Domain Adaptation via Augmentation-Based Sample Query and Progressive Model Adaptation",
+    "authors": "Shuang Li, Rui Zhang, Kaixiong Gong, Mixue Xie, Wenxuan Ma, and Guangyu Gao*",
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2023",
+    "year": 2023,
+    "links": []
+  },
+  {
+    "title": "CoinSeg: Contrast Inter- and Intra- Class Representations for Incremental Segmentation",
+    "authors": "Zekang Zhang, Guangyu Gao*, Jianbo Jiao, Chi Harold Liu, Yunchao Wei",
+    "venue": "International Conference on Computer Vision (ICCV), 2023. （CCF-A类）",
+    "year": 2023,
+    "links": [
+      "https://github.com/guangyu-ryan/CoinSeg"
+    ]
+  },
+  {
+    "title": "Hierarchical Context-Agnostic Network with Contrastive Feature Diversity for One-Shot Semantic Segmentation",
+    "authors": "Zhiyuan Fang, Guangyu Gao*, Zekang Zhang, Anqi Zhang",
+    "venue": "Journal of Visual Communication and Image Representation, 2023,90:1-12.",
+    "year": 2023,
+    "links": [
+      "https://github.com/fangzy97/hcnet"
+    ]
+  },
+  {
+    "title": "DANet: Semi-supervised Differentiated Auxiliaries Guided Network for Video Action Recognition",
+    "authors": "Guangyu Gao, Ziming Liu, Guangjun Zhang, Jinyang Li, and A. K. Qin",
+    "venue": "Neural Networks, 2023, 158: 121-131",
+    "year": 2023,
+    "links": []
+  },
+  {
+    "title": "DRNet: Double Recalibration Network for Few-Shot Semantic Segmentation",
+    "authors": "Guangyu Gao, Zhiyuan Fang, Cen Han, Yunchao Wei, Chi Harold Liu, and Shuicheng Yan",
+    "venue": "IEEE Transactions on Image Processing, 2022, 31: 6733-6746.",
+    "year": 2022,
+    "links": [
+      "https://github.com/guangyu-ryan/drnet"
+    ]
+  },
+  {
+    "title": "Mining Unseen Classes via Regional Objectness: A Simple Baseline for Incremental Segmentation",
+    "authors": "Zekang Zhang, Guangyu Gao*, Zhiyuan Fang, Jianbo Jiao and Yunchao Wei",
+    "venue": "Conference on Neural Information Processing Systems (NeurIPS 2022), 35, 24340-24353.",
+    "year": 2022,
+    "links": [
+      "https://github.com/guangyu-ryan/MicroSeg"
+    ]
+  },
+  {
+    "title": "AONet: Attentional Occlusion-aware Network for Occluded Person Re-identification",
+    "authors": "Guangyu Gao, Qianxiang Wang, Jing Ge and Yan Zhang",
+    "venue": "Proceedings of the Asian Conference on Computer Vision. 2022: 1606-1621.",
+    "year": 2022,
+    "links": []
+  },
+  {
+    "title": "Adaptive Spatial-BCE Loss for Weakly Supervised Semantic Segmentation",
+    "authors": "Tong Wu, Guangyu Gao*, et al",
+    "venue": "European Conference on Computer Vision (ECCV 2022): 199-216.",
+    "year": 2022,
+    "links": [
+      "https://github.com/guangyu-ryan/Spatial-BCE"
+    ]
+  },
+  {
+    "title": "Hardest and Semi-Hard Negative Pairs Mining for Text-based Person Search with Visual-Textual Attention",
+    "authors": "Jing Ge, Qianxiang Wang, Guangyu Gao",
+    "venue": "Multimedia Systems, 2022: 1-13.",
+    "year": 2022,
+    "links": []
+  },
+  {
+    "title": "Perceiving Informative Keypoints: A Self-attention Approach for Person Search",
+    "authors": "Guangyu Gao, Cen Han, Zhen Liu",
+    "venue": "Signal Processing: Image Communication, 2022, 101: 116558.",
+    "year": 2022,
+    "links": []
+  },
+  {
+    "title": "HRDNet: High-resolution Detection Network for Small Objects",
+    "authors": "Ziming Liu, Guangyu Gao*, Lin Sun et al",
+    "venue": "IEEE ICME 2021. Oral Paper",
+    "year": 2021,
+    "links": []
+  },
+  {
+    "title": "Embedded Discriminative Attention Mechanism for Weakly Supervised Semantic Segmentation",
+    "authors": "Tong Wu, Junshi Huang, Guangyu Gao* et al",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2021: 16765-16774.",
+    "year": 2021,
+    "links": [
+      "https://github.com/guangyu-ryan/EDAM"
+    ]
+  },
+  {
+    "title": "Temporal Memory Network towards Real-time Video Understanding",
+    "authors": "Ziming Liu, Jinyang Li, Guangyu Gao*, Alex K. Qin",
+    "venue": "IEEE ACCESS. 2020",
+    "year": 2020,
+    "links": []
+  },
+  {
+    "title": "Anti-Distractors: Two-branch Siamese Tracker with both Static and Dynamic Filters for Object Tracking",
+    "authors": "Hao Shen, Defu Lin, Tao Song, Guangyu Gao*",
+    "venue": "Multimedia Systems, 2020, 26(6): 631-641",
+    "year": 2020,
+    "links": []
+  },
+  {
+    "title": "IPG-Net: Image Pyramid Guidance Network for Small Object Detection",
+    "authors": "Ziming Liu, Guangyu Gao*, Lin Sun, Li Fang",
+    "venue": "The Conference on Computer Vision and Pattern Recognition (CVPR) 2020, Anti-UAV Workshop &Challenge. 2020",
+    "year": 2020,
+    "links": []
+  },
+  {
+    "title": "Action Recognition with Bootstrapping based Long-range Temporal Context Attention",
+    "authors": "Ziming Liu, Guangyu Gao*, A. K. Qin, Tong Wu and Chi Harold liu,",
+    "venue": "Proceedings of the 27th ACM International Conference on Multimedia. 2019: 583-591.",
+    "year": 2019,
+    "links": []
+  },
+  {
+    "title": "Real-time Small Traffic Sign Detection with Revised Faster-RCNN",
+    "authors": "Cen Han, Guangyu Gao* et al",
+    "venue": "Multimedia Tools and Applications. 2018:1-16",
+    "year": 2018,
+    "links": []
+  },
+  {
+    "title": "Optimal Feature Combination Analysis for Crowd Saliency Prediction",
+    "authors": "Guangyu Gao, Cen Han et al",
+    "venue": "Journal of Visual Communication and Image Representation. 50(1):1-8, 2018",
+    "year": 2018,
+    "links": []
+  },
+  {
+    "title": "Cloud-based Actor Identification with Batch-Orthogonal Local-Sensitive Hashing and Sparse Representation",
+    "authors": "Guangyu Gao, Chi Harold Liu, Min Chen, Song Guo and Kin K. Leung,",
+    "venue": "IEEE Trans. On Multimedia 2016",
+    "year": 2016,
+    "links": []
+  },
+  {
+    "title": "The Future of Smart Dressing Mirror",
+    "authors": "Guangyu Gao, Chenchen Bai, Wei Zheng and Chi Harold Liu",
+    "venue": "In the 12th IEEE International Conference on Ubiquitous Intelligence and Computing (UIC 2015)",
+    "year": 2015,
+    "links": []
+  },
+  {
+    "title": "Cast2Face: Assigning Character Names onto Faces in Movie with Actor-Character Correspondence",
+    "authors": "Guangyu Gao, Mengdi Xu, Jialie Shen, Huadong Ma and Shuicheng Yan",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT). 2015",
+    "year": 2015,
+    "links": []
+  },
+  {
+    "title": "Batch-Orthogonal Locality-Sensitive Hashing for Angular Similarity",
+    "authors": "Jianqiu Ji, Shuicheng Yan, Jianmin Li, Guangyu Gao, Qi Tian and Bo Zhang",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI). 2014",
+    "year": 2014,
+    "links": []
+  },
+  {
+    "title": "Adaptive Learning for Celebrity Identification with Video Context",
+    "authors": "Chao Xiong, Guangyu Gao(Equal Contribution), Zhengjun Zha, Shuicheng Yan, Huadong Ma, Tae-Kyun Kim,",
+    "venue": "IEEE Transactions on Multimedia (TMM). 2014",
+    "year": 2014,
+    "links": []
+  }
+]
