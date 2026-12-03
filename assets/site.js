@@ -23,7 +23,7 @@ document.addEventListener('keydown', event => {
 document.addEventListener('click', event => {
   if (!event.target.closest('.header-inner')) closeMenu();
 });
-window.matchMedia('(max-width: 590px)').addEventListener('change', closeMenu);
+window.matchMedia('(max-width: 720px)').addEventListener('change', closeMenu);
 
 // Publications are rendered in HTML; search progressively enhances the archive.
 const search = document.querySelector('#publication-search');
@@ -33,7 +33,6 @@ const count = document.querySelector('#result-count');
 const empty = document.querySelector('#empty-state');
 if (search && year) {
   const rows = [...document.querySelectorAll('[data-publication]')];
-  const groups = [...document.querySelectorAll('[data-year-group]')];
   const params = new URLSearchParams(location.search);
   search.value = params.get('q') || '';
   const requestedYear = params.get('year');
@@ -47,7 +46,6 @@ if (search && year) {
       row.hidden = !matches;
       if (matches) shown++;
     }
-    for (const group of groups) group.hidden = ![...group.querySelectorAll('[data-publication]')].some(row => !row.hidden);
     count.textContent = `Showing ${shown} of ${rows.length} publications`;
     empty.hidden = shown > 0;
     if (updateUrl) {

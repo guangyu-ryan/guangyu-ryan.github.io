@@ -74,6 +74,17 @@ def main():
     for p in publications:
         if p['title'] not in archive:
             errors.append(f'Publication missing: {p["title"]}')
+    if 'data-year-group' in archive or 'class="year-heading"' in archive:
+        errors.append('Publication archive must remain a continuous list, without year sections')
+    home = sources['index.html']
+    if home.count('class="selected-work"') < 7:
+        errors.append('Homepage must include at least seven representative works')
+    for name in ['index.html', 'RESEARCH_PLAN.html']:
+        if '1 PhD student' not in sources[name] or "3–4 master's students" not in sources[name]:
+            errors.append(f'{name}: missing current recruitment information')
+    for name in ['index.html', 'ABOUT.html', 'RESEARCH_PLAN.html']:
+        if 'embodied' not in sources[name].lower():
+            errors.append(f'{name}: embodied intelligence research is missing')
     combo = sources['CoMBO.html']
     if 'ru2022learning' in combo or 'xxx-xxx' in combo or '2407.09838' in combo:
         errors.append('Incorrect legacy CoMBO citation or paper URL remains')

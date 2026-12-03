@@ -13,7 +13,9 @@ readable with JavaScript disabled.
   `authors`, `venue`, `year` and a `links` array.
 - Biography, research, honors, courses, projects: edit `tools/build_site.py`.
 - Homepage featured works: edit `home()` in `tools/build_site.py`. The current
-  homepage deliberately contains only a short biography and four recent works.
+  homepage contains a short biography, a brief recruitment note, and seven
+  representative works. Featured papers are matched by title, so adding new
+  publication records does not silently change the homepage selection.
 - Appearance: edit `assets/site.css`.
 - Search, menu and citation-copy interactions: edit `assets/site.js`.
 
@@ -30,7 +32,7 @@ HTML directly; no custom build workflow is needed.
 
 | URL | Content |
 | --- | --- |
-| `index.html` | Short biography and four recent representative papers with figures |
+| `index.html` | Biography, research focus, recruitment and seven illustrated works |
 | `ABOUT.html` | Background, research interests, honors and contact information |
 | `PUBLICATIONS.html` | Publication archive with text and year filters, book |
 | `PROJECT.html` | Featured project and research repositories |
@@ -54,10 +56,28 @@ Clicking a thumbnail opens the original figure at full size.
 - SELF1E: `ANDYZAQ/SELF1E`, `figs/SelfReplication.png`.
 - ReBac: coauthor `JianboJiao/jianbojiao.github.io`, `img/rebac.png`.
 - CoMBO: the existing local figure `template/pc/skin/images/start.png`.
+- PRFormer: coauthor `JianboJiao/jianbojiao.github.io`, `img/prformer.png`.
+- GF-SAM: the same coauthor site, `img/neurips24_bridge.png`.
+- CoinSeg: the same coauthor site, `img/iccv23coinseg.png`.
 
 These are source figures, not synthetic research diagrams. Publication metadata
 is retained from the original website; the redesign does not silently change
 author attribution or publication claims.
+
+## Profile information
+
+The BIT faculty profile was checked on 2026-12-03:
+https://cs.bit.edu.cn/szdw/jsml/bssds/609571a0ed5d4c1ebb0808a0bd7c46b8.htm
+
+Relevant updates include PhD supervision, the IBM visiting appointment, selected
+funding, professional service, teaching awards, and contact details. Paper author
+lists remain based on the publication records rather than being overwritten
+from the Chinese profile. Recruitment uses the owner's latest instructions:
+about one PhD student and three to four master's students annually.
+
+The publication archive is one continuous list in descending date order.
+Individual venue details retain their years; optional search and year filters
+remain available. The corresponding-author legend stays visible after filtering.
 
 Publication search also accepts URLs such as `PUBLICATIONS.html?q=segmentation`
 and `PUBLICATIONS.html?year=2026`. The archive is rendered as static HTML, so it
