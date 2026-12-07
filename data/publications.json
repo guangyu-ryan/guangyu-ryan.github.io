@@ -1,5 +1,15 @@
 [
   {
+    "title": "Weakly Supervised Incremental Segmentation via Semantic Anchors and Spatial Arbitration",
+    "authors": "Z. Wang, K. Fang and Guangyu Gao",
+    "venue": "2026 IEEE International Conference on Multimedia and Expo (ICME), Bangkok, Thailand, 2026, pp. 1–6.",
+    "year": 2026,
+    "doi": "10.1109/ICME66108.2026.11791386",
+    "links": [
+      "https://ieeexplore.ieee.org/abstract/document/11791386/"
+    ]
+  },
+  {
     "title": "FlowSeg: Dynamic Semantic Guidance for LLM-Conditioned Segmentation",
     "authors": "Zekang Zhang, Guangyu Gao*, Youyun Tang, ChengJing Wu, Xiaochao Qu, Chi Harold Liu, Jianbo Jiao, Yunchao Wei, Luoqi Liu, Ting Liu",
     "venue": "International Conference on Machine Learning (ICML). 2026: Accepted.",

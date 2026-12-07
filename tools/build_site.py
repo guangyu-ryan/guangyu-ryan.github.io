@@ -74,7 +74,7 @@ def pub_row(p, archive=False):
     authors = re.sub(r'Guangyu Gao(?:\s*\*)?', lambda m: '<strong>' + m.group(0).replace(' *', '*') + '</strong>', E(p['authors']))
     links = []
     for url in p['links']:
-        label = 'Code' if 'github.com/' in url else ('Paper' if url.endswith('.pdf') else 'Project')
+        label = 'Code' if 'github.com/' in url else ('Paper' if url.endswith('.pdf') or 'ieeexplore.ieee.org/' in url or 'doi.org/' in url else 'Project')
         links.append(link(url, label))
     title = link(p['links'][0], E(p['title'])) if p['links'] else E(p['title'])
     attrs = f' data-publication data-year="{p["year"]}"' if archive else ''
